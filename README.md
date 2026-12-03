@@ -104,6 +104,7 @@ If you like these building blocks, check out [componently.com](https://www.compo
 - [Raygun Crash Reporting](https://raygun.com/platform/crash-reporting) - Error monitoring as part of the Raygun suite.
 - [Honeybadger](https://www.honeybadger.io/) - Error, uptime and check-in monitoring.
 - [Rollbar](https://rollbar.com/) - Error monitoring with the ability to replay HTTP requests that caused errors.
+- [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) - Uptime checks and heartbeat endpoints for scheduled jobs, with hosted status pages.
 
 ## Content Management
 - [Contentful](https://www.contentful.com) - Headless content management system.
