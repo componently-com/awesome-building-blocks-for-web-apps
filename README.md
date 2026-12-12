@@ -122,6 +122,7 @@ If you like these building blocks, check out [componently.com](https://www.compo
 - [CCM19](https://www.ccm19.de/) - German cookie consent manager.
 - [CookieInformation](https://cookieinformation.com/) - Focus on compliance reporting via a dashboard.
 - [CookiePro](https://www.cookiepro.com/) - Cookie management as part of a privacy management solution.
+- [TrustConsent](https://docs.trustcomponent.com/consent/) - Hosted cookie consent manager with page scans, script controls and consent records.
 - [React Cookie Consent](https://github.com/Mastermindzh/react-cookie-consent) - A small and customizable cookie consent bar for React applications.
 - [React Cookie Banner](https://github.com/buildo/react-cookie-banner) - React cookie banner which can be automatically dismissed with a scroll.
 
