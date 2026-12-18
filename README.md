@@ -39,6 +39,7 @@ If you like these building blocks, check out [componently.com](https://www.compo
 ## UI Elements
 
 - [Tailwind UI](https://tailwindui.com/) - UI components, by the creators of Tailwind CSS.
+- [Gelatin UI](https://gelatinui.com/) - React form controls and dashboard blocks with previews and per-component installation through shadcn.
 - [Webix](https://webix.com/) - JavaScript UI library and framework for displaying data in different ways.
 - [Highcharts](https://www.highcharts.com/) - Interactive charts for web.
 - [Webatoms](https://www.webatoms.in) - JavaScript bridge for Xamarin.Forms.
